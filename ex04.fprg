@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex04"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-15 11:00:06 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTsyMDI2LTA0LTE1OyIxMDo0NDoyNSAiOzIxOTM="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTsyMDI2LTA0LTE1OyIxMTowMDowNiAiOzE7MjI5Mw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="senhaUm, senhaDois" type="String" array="False" size=""/>
+            <output expression="&quot;Cadaste uma senha:&quot;" newline="True"/>
+            <input variable="senhaUm"/>
+            <output expression="&quot;Digite a senha novamente&quot;" newline="True"/>
+            <input variable="senhaDois"/>
+            <if expression="senhaUm == senhaDois">
+                <then>
+                    <output expression="&quot;Acesso permitido&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Senha incorreta&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
